@@ -1,5 +1,5 @@
 {
-  "Bluswatervoorziening": ["Bovengronds.png","Bovengronds.svg","Geboorde_put.svg","Ondergronds.png","Ondergronds.svg","Prive_Bovengronds.svg","Prive_Ondergronds.svg","Secundair.png","Secundair.svg","Tertiair.png","Tertiair.svg","mkon_bluswaterriool.svg","mkon_bovengronds.svg","mkon_geboordeput.svg","mkon_ondergronds.svg","mkon_openwater.svg","mkon_opvoerpomp.svg"],
+  "Bluswatervoorziening": ["Bovengronds.png","Bovengronds.svg","Geboorde_put.svg","Ondergronds.png","Ondergronds.svg","Prive_Bovengronds.svg","Prive_Ondergronds.svg","mkon_bluswaterriool.svg","mkon_bovengronds.svg","mkon_geboordeput.svg","mkon_ondergronds.svg","mkon_openwater.svg","mkon_opvoerpomp.svg"],
   "Energieonderbrekingen": ["elec_onderbreking.svg","gas_onderbreking.svg"],
   "Evenementen": ["aevenementen.svg","bevenementen.svg","cevenementen.svg","evenementen.svg","nbevenementen.svg","paasvuur_icon.svg"],
   "GMS": [],
